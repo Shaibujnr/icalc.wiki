@@ -1,10 +1,10 @@
 # 07/03/2015
-**Commit jnrshb/icalc@aff3877b451072a6f62f7469f4e813cf883ebaf8 **
+**Commit jnrshb/icalc@aff3877b451072a6f62f7469f4e813cf883ebaf8**
 
 A simple, naive implementation of icalc only capable of evaluation expressions with the addition '+' operator. It's barely usable in this form.
 
 
-** Commit jnrshb/icalc@92c836db9fa630c87aefe3a416791cfab676e9fb **
+**Commit jnrshb/icalc@92c836db9fa630c87aefe3a416791cfab676e9fb**
 
 Support for the subtraction '-' operator was added in a very 'hacky' manner; though it works for simple expressions having the '+' and/or '-' operators, it's not a decent implementation.
 
